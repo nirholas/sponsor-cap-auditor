@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "sponsor-cap-auditor"
-abstract: "Model fee and resource caps from v1 transactionConfig for paymasters and co-signers."
+abstract: "Static browser tool that turns key=value lines into a SHA-256 hashed JSON disclosures object with a fixed review-required score and a byte meter against Solana's 4,096-byte v1 limit. Despite the name it models no sponsor or paymaster caps and checks nothing on chain."
 repository-code: "https://github.com/nirholas/sponsor-cap-auditor"
-url: "https://three.ws"
+url: "https://nirholas.github.io/sponsor-cap-auditor/"
 authors:
   - name: three.ws
     website: "https://three.ws"

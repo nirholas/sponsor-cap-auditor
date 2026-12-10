@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Model fee and resource caps from v1 transactionConfig for paymasters and co-signers.
+Turn `key=value` lines into a hashed JSON `disclosures` object and show how it sizes against the 4,096-byte Solana transaction v1 limit. It models no sponsor or paymaster fee caps and verifies nothing.
 
 ## User flow
 
